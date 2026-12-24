@@ -20,14 +20,14 @@
 ## 最近提交
 
 <!-- activity:start -->
+- 2026-12-25　[NJU-Hub 31b54a5](https://github.com/Mellow-Winds/NJU-Hub/commit/31b54a5bf0db96e19b54df6ad013db5af83e9564)　chore: release v26.10.0, compare against formal releases, and untrack tests
+- 2026-12-25　[NJU-Hub 31c7c9c](https://github.com/Mellow-Winds/NJU-Hub/commit/31c7c9cd0deea87e79b2d329143f1316b5b47652)　feat: 添加发布工作流以自动化版本发布过程
+- 2026-12-25　[NJU-Hub 3567df4](https://github.com/Mellow-Winds/NJU-Hub/commit/3567df4568272f9c010357cdfef351ebc9629e6c)　feat: v26.9.0 liquid glass UI overhaul, message settings rewrite, and rolling prerelease workflow
 - 2026-12-20　[MeiloX/MeiloX #215](https://github.com/MeiloX/MeiloX/pull/215)　fix(local): 跳过失效的 MediaStore 索引，避免重复添加本地歌曲
 - 2026-12-19　[idealclover/Friend-Link-House #13](https://github.com/idealclover/Friend-Link-House/pull/13)　添加友链：MellowBlog
 - 2026-12-19　[MeiloX/MeiloX #211](https://github.com/MeiloX/MeiloX/pull/211)　fix(source): 支持音乐源账号使用特殊 Unicode 空白昵称
 - 2026-12-19　[MeiloX/MeiloX-QQMusic-Source #2](https://github.com/MeiloX/MeiloX-QQMusic-Source/pull/2)　fix(source): 支持 QQ 音乐特殊 Unicode 空白昵称
 - 2026-12-19　[MeiloX/MeiloX #210](https://github.com/MeiloX/MeiloX/pull/210)　feat(lyrics): 支持按音源自定义歌词匹配优先级，优化 QQ 音乐歌词获取
-- 2026-11-26　[Cobylinweiqi/FakeLoc #6](https://github.com/Cobylinweiqi/FakeLoc/pull/6)　修复自动开启宿主 WebView 调试导致的微信偶发闪退
-- 2026-11-14　[NJU-Hub 0992dfe](https://github.com/Mellow-Winds/NJU-Hub/commit/0992dfee9e1fe8d4582e1cf9b5b9edc9eeedf2b8)　Add unit tests for ehall core functionality and lifecycle management
-- 2026-10-13　[SE2 116e197](https://github.com/Mellow-Winds/SE2/commit/116e197dfccb85947345a6822310094977e562a3)　Add frontend tests for annotation, browser, and design; implement Vite config and backend scripts
 <!-- activity:end -->
 
 ## 一年的颜色
@@ -35,7 +35,7 @@
 ![过去一年 GitHub 贡献日历，颜色随月份变化，同月颜色越深表示贡献越活跃](assets/year.svg)
 
 <!-- calendar:start -->
-2025-12-21 至 2026-12-23，共 **82** 天有贡献。 [查看公开动态 ↗](https://github.com/Mellow-Winds?tab=overview)
+2025-12-21 至 2026-12-24，共 **82** 天有贡献。 [查看公开动态 ↗](https://github.com/Mellow-Winds?tab=overview)
 <!-- calendar:end -->
 
 ## 代码之外
