@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 248">
   <defs>
-    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111c35"/><stop offset=".78" stop-color="#919AC7"/></linearGradient>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#111c35"/><stop offset=".78" stop-color="#A8B8D8"/></linearGradient>
     <clipPath id="frame"><rect width="960" height="248" rx="18"/></clipPath>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="960" height="248" fill="url(#sky)"/>
     <circle cx="745" cy="98" r="52" fill="#fff8dc" opacity=".16"/>
     <circle cx="745" cy="98" r="36" fill="#fff8dc"/>
-    <path fill="#919AC7" d="M0 157L92 125 206 164 256 152 422 184 564 130 594 136 674 96 785 161 902 119 960 132V248H0"/>
+    <path fill="#A8B8D8" d="M0 157L92 125 206 164 256 152 422 184 564 130 594 136 674 96 785 161 902 119 960 132V248H0"/>
     <path fill="#fff" opacity="0.8" d="M604 131L674 96 729 128 680 111 693 126 657 111Z"/>
     <path fill="#293e59" opacity=".42" d="M0 146Q124 210 240 184T513 169L592 181 786 134 838 146 960 93V248H0"/>
     <path fill="#172d43" opacity=".86" d="M0 169Q180 190 277 222T625 210Q782 180 960 152V248H0"/>
