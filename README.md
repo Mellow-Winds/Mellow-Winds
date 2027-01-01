@@ -35,7 +35,7 @@
 ![过去一年 GitHub 贡献日历，颜色随月份变化，同月颜色越深表示贡献越活跃](assets/year.svg)
 
 <!-- calendar:start -->
-2025-12-28 至 2026-12-31，共 **84** 天有贡献。 [查看公开动态 ↗](https://github.com/Mellow-Winds?tab=overview)
+2025-12-28 至 2027-01-01，共 **84** 天有贡献。 [查看公开动态 ↗](https://github.com/Mellow-Winds?tab=overview)
 <!-- calendar:end -->
 
 ## 代码之外
